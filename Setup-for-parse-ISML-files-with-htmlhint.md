@@ -1,4 +1,4 @@
-# Parse ISML files
+## Parse ISML files
 
 **ISML** files can be parsed with the [`htmlhint`](https://github.com/htmlhint/HTMLHint) tool.
 
