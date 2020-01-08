@@ -18,7 +18,7 @@ In atom, errors can be viewed via UI with the [`linter`](https://github.com/stee
 
 ## Settings
 
-Once the above packages are installed, the following `linter-htmlhint` package configuration is required:
+Once the above packages are installed, the following [`linter-htmlhint`](https://github.com/AtomLinter/linter-htmlhint) package configuration is required:
 
 ![Hero settings htlhint](https://user-images.githubusercontent.com/15775323/71942332-222a5100-31bd-11ea-8b46-4f8d178fb4ec.png)
 
