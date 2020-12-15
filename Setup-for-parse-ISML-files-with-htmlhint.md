@@ -9,12 +9,13 @@ In atom, errors can be viewed via UI with the [`linter`](https://github.com/stee
 
 **via CLI**:
 -  `$ apm install linter`
+-  `$ apm install linter-ui-default`
 -  `$ apm install linter-htmlhint`
 
 **via Atom UI**:
 1.  in Settings View using <kbd>Cmd+</kbd> on macOS or <kbd>Ctrl+</kbd>, on other platforms
 2.  Click the Install tab on the left side
-3.  Enter `linter` &amp; `linter-htmlhint` in the search box and press <kbd>Enter</kbd> 
+3.  Enter `linter-htmlhint` in the search box and press <kbd>Enter</kbd> 
 
 ## Settings
 
